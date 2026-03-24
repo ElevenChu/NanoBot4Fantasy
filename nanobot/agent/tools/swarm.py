@@ -1,0 +1,1 @@
+        lines.append(f"Tasks ({len(status['tasks'])}):")
